@@ -15,11 +15,11 @@ from markdown.extensions.toc import slugify_unicode
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "_site"
-REPO_URL = "https://github.com/jxiot/jd-screen"
+REPO_URL = "https://github.com/jxiot/jd-screen-mcp"
 BRAND_ICON = ROOT / "assets/icon.png"
 BRAND_ICON_2X = ROOT / "assets/icon@2x.png"
 
-TITLE = "京东中控屏 MCP 服务接入指南"
+TITLE = "jd-screen-mcp · 京东中控屏 MCP 服务接入指南"
 SUBTITLE = "京东中控屏在局域网内提供 MCP 服务，Agent 连上后即可查询房间、设备状态并控制全屋设备。"
 DESCRIPTION = "京东中控屏（智能家居网关）MCP 服务接入指南：服务发现、传输约定、JSON-RPC 方法、工具与错误处理。"
 
@@ -204,7 +204,7 @@ TEMPLATE = """<!doctype html>
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="./"><img src="icon.png" alt="京东小家">京东中控屏 MCP</a>
+    <a class="brand" href="./"><img src="icon.png" alt="京东小家">jd-screen-mcp</a>
     <nav>{nav}<a href="{repo}">GitHub</a></nav>
   </div>
 </header>

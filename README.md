@@ -1,4 +1,4 @@
-# 京东中控屏 MCP 服务接入指南
+# jd-screen-mcp · 京东中控屏 MCP 服务接入指南
 
 京东中控屏（智能家居网关）在局域网内提供一个 MCP（Model Context Protocol）服务，Agent 连上后即可查询房间/设备状态并控制全屋设备。本文面向要接入这个服务的 Agent / MCP 客户端。
 
